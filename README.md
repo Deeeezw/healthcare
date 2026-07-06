@@ -1,4 +1,4 @@
-# 🏥 Healthcare Semantic Web Knowledge Graph
+#  Healthcare Semantic Web Knowledge Graph
 
 A full-stack **Semantic Web** application that transforms a raw healthcare CSV dataset into a queryable, visualizable **Knowledge Graph** using RDF, OWL, SPARQL, Apache Jena Fuseki, Neo4j, and Flask.
 
@@ -6,7 +6,7 @@ A full-stack **Semantic Web** application that transforms a raw healthcare CSV d
 
 ---
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Overview](#-overview)
 - [Features](#-features)
@@ -23,7 +23,7 @@ A full-stack **Semantic Web** application that transforms a raw healthcare CSV d
 
 ---
 
-## 🌐 Overview
+##  Overview
 
 This project demonstrates the full **Semantic Web pipeline**:
 
@@ -37,26 +37,26 @@ The domain is **Healthcare**, with entities including Patients, Doctors, Hospita
 
 ---
 
-## ✨ Features
+##  Features
 
 ### Core
-- 🧠 **Knowledge Graph** with 1,466+ RDF triples
-- 🔍 **SPARQL Queries** — 7 different queries against Apache Jena Fuseki
-- 🏛️ **OWL Ontology** — Classes, Object Properties, Datatype Properties, subClassOf hierarchy
-- 📊 **Dashboard** — Interactive Bootstrap table with search, statistics cards
-- 🗺️ **GeoSPARQL** — Hospital locations encoded as WKT POINT coordinates
-- 🔗 **Entity Detail** — Click any entity to view all its RDF triples
+-  **Knowledge Graph** with 1,466+ RDF triples
+-  **SPARQL Queries** — 7 different queries against Apache Jena Fuseki
+-  **OWL Ontology** — Classes, Object Properties, Datatype Properties, subClassOf hierarchy
+-  **Dashboard** — Interactive Bootstrap table with search, statistics cards
+-  **GeoSPARQL** — Hospital locations encoded as WKT POINT coordinates
+-  **Entity Detail** — Click any entity to view all its RDF triples
 
 ### Bonus
-- ⚡ **REST API** — 10 JSON endpoints via Flask
-- 🕷️ **Web Scraping** — Wikipedia descriptions for all medications & diseases
-- 💊 **Tooltip Descriptions** — Hover over disease/medication to see Wikipedia summary
-- 📈 **Analytics Chart** — Disease distribution histogram (Plotly)
-- 🗃️ **Dual Storage** — Apache Jena Fuseki + Neo4j
+-  **REST API** — 10 JSON endpoints via Flask
+-  **Web Scraping** — Wikipedia descriptions for all medications & diseases
+-  **Tooltip Descriptions** — Hover over disease/medication to see Wikipedia summary
+-  **Analytics Chart** — Disease distribution histogram (Plotly)
+-  **Dual Storage** — Apache Jena Fuseki + Neo4j
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -73,7 +73,7 @@ The domain is **Healthcare**, with entities including Patients, Doctors, Hospita
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 semantic/
@@ -96,7 +96,7 @@ semantic/
 
 ---
 
-## 📦 Prerequisites
+## Prerequisites
 
 Before running this project, you need:
 
@@ -109,7 +109,7 @@ Before running this project, you need:
 
 ---
 
-## ⚙️ Setup & Installation
+## Setup & Installation
 
 ### 1. Clone the repository
 
@@ -142,7 +142,7 @@ Extract Fuseki zip, then in the Fuseki folder:
 
 ---
 
-## 🚀 Running the Application
+## Running the Application
 
 Run each step in order from the project folder:
 
@@ -175,7 +175,7 @@ Open your browser: **http://localhost:5000** 🎉
 
 ---
 
-## 🔌 API Endpoints
+## API Endpoints
 
 | Endpoint | Method | Type | Description |
 |---|---|---|---|
@@ -218,7 +218,7 @@ Open your browser: **http://localhost:5000** 🎉
 
 ---
 
-## 🧠 Ontology Design
+## Ontology Design
 
 ### Class Hierarchy
 
@@ -256,7 +256,7 @@ PREFIX geo: <http://www.opengis.net/ont/geosparql#>
 
 ---
 
-## 🕷️ Web Scraping
+## Web Scraping
 
 `scraper.py` uses the **Wikipedia REST API** (no API key needed) to fetch descriptions for:
 
@@ -269,7 +269,7 @@ Descriptions appear as **hover tooltips** on the disease badges and medication n
 
 ---
 
-## 📊 Knowledge Graph Statistics
+## Knowledge Graph Statistics
 
 | Component | Count |
 |---|---|
@@ -285,23 +285,9 @@ Descriptions appear as **hover tooltips** on the disease badges and medication n
 
 ---
 
-## 📝 Rubric Compliance
 
-| Criteria | Weight | Status |
-|---|---|---|
-| Domain Analysis & Ontology | 20 pts | ✅ Full |
-| RDF & RDFS Implementation | 20 pts | ✅ Full |
-| Data Storage (Graph DB) | 20 pts | ✅ Full |
-| Semantic Query (SPARQL) | 20 pts | ✅ Full |
-| UI Visualization | 20 pts | ✅ Full |
-| **REST API Bonus** | +5 | ✅ |
-| **Web Scraping Bonus** | +5 | ✅ |
-| **GeoSPARQL Bonus** | +5 | ✅ |
-| **Analytics Dashboard Bonus** | +5 | ✅ |
 
----
-
-## 🗂️ Dataset
+## Dataset
 
 Source: [Kaggle — Healthcare Dataset](https://www.kaggle.com/datasets/prasad22/healthcare-dataset)
 
@@ -309,6 +295,6 @@ The dataset contains synthetic patient records with fields: Name, Age, Gender, B
 
 ---
 
-## 📄 License
+## License
 
 This project is for educational purposes only.
