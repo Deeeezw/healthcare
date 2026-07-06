@@ -171,7 +171,7 @@ python scraper.py
 python app.py
 ```
 
-Open your browser: **http://localhost:5000** 🎉
+Open your browser: **http://localhost:5000** 
 
 ---
 
