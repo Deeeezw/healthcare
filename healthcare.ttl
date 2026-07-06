@@ -1,0 +1,1901 @@
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix hc: <http://127.0.0.1:5000/db/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+hc:CancerPatient a owl:Class ;
+    rdfs:subClassOf hc:Patient .
+
+hc:Location a owl:Class .
+
+hc:Medication_Aspirin hc:description "Aspirin is the genericized trademark for acetylsalicylic acid (ASA), a nonsteroidal anti-inflammatory drug (NSAID) used to reduce pain, fever, and inflammation, and as an antithrombotic. Aspirin is used to treat inflammatory conditions including Kawasaki disease, pericarditis, and rheumatic fever." ;
+    hc:wikiUrl "https://en.wikipedia.org/wiki/Aspirin" .
+
+hc:Medication_Ibuprofen hc:description "Ibuprofen is a nonsteroidal anti-inflammatory drug (NSAID) that is used to relieve pain, fever, and inflammation. This includes painful menstrual periods, migraines, and rheumatoid arthritis. It can be taken orally or intravenously. It typically begins working within an hour." ;
+    hc:wikiUrl "https://en.wikipedia.org/wiki/Ibuprofen" .
+
+hc:Medication_Lipitor hc:description "Atorvastatin, sold under the brand name Lipitor among others, is a statin medication used to prevent cardiovascular disease in those at high risk and to treat abnormal lipid levels. For the prevention of cardiovascular disease, statins are a first-line treatment in reducing cholesterol. It is taken by mouth." ;
+    hc:wikiUrl "https://en.wikipedia.org/wiki/Atorvastatin" .
+
+hc:Medication_Paracetamol hc:description "Paracetamol, or acetaminophen, is an analgesic and antipyretic agent used to treat fever and mild to moderate pain. It is a widely available over-the-counter drug sold generically or under various brand names, including Tylenol and Panadol." ;
+    hc:wikiUrl "https://en.wikipedia.org/wiki/Paracetamol" .
+
+hc:Medication_Penicillin hc:description "Penicillins are a group of β-lactam antibiotics originally obtained from Penicillium moulds, principally P. chrysogenum and P. rubens. Most penicillins in clinical use are synthesised by P. chrysogenum using deep tank fermentation and then purified. A number of natural penicillins have been discovered, but only two purified compounds are in clinical use: penicillin G and penicillin V. Penicillins were among the first medications to be effective against many bacterial infections caused by staphyl" ;
+    hc:wikiUrl "https://en.wikipedia.org/wiki/Penicillin" .
+
+hc:Patient1 a hc:Patient ;
+    hc:first_name "Bobby JacksOn" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital1 ;
+    hc:treatedBy hc:Doctor1 ;
+    hc:usesMedication hc:Medication1 .
+
+hc:Patient10 a hc:Patient ;
+    hc:first_name "ChRISTopher BerG" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital10 ;
+    hc:treatedBy hc:Doctor10 ;
+    hc:usesMedication hc:Medication10 .
+
+hc:Patient100 a hc:Patient ;
+    hc:first_name "MaRk foRD" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital100 ;
+    hc:treatedBy hc:Doctor100 ;
+    hc:usesMedication hc:Medication100 .
+
+hc:Patient11 a hc:Patient ;
+    hc:first_name "mIchElLe daniELs" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital11 ;
+    hc:treatedBy hc:Doctor11 ;
+    hc:usesMedication hc:Medication11 .
+
+hc:Patient12 a hc:Patient ;
+    hc:first_name "aaRon MARtiNeZ" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital12 ;
+    hc:treatedBy hc:Doctor12 ;
+    hc:usesMedication hc:Medication12 .
+
+hc:Patient13 a hc:Patient ;
+    hc:first_name "connOR HANsEn" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital13 ;
+    hc:treatedBy hc:Doctor13 ;
+    hc:usesMedication hc:Medication13 .
+
+hc:Patient14 a hc:Patient ;
+    hc:first_name "rObeRt bAuer" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital14 ;
+    hc:treatedBy hc:Doctor14 ;
+    hc:usesMedication hc:Medication14 .
+
+hc:Patient15 a hc:Patient ;
+    hc:first_name "bROOkE brady" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital15 ;
+    hc:treatedBy hc:Doctor15 ;
+    hc:usesMedication hc:Medication15 .
+
+hc:Patient16 a hc:Patient ;
+    hc:first_name "MS. nAtalIE gAMble" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Obesity ;
+    hc:registeredAt hc:Hospital16 ;
+    hc:treatedBy hc:Doctor16 ;
+    hc:usesMedication hc:Medication16 .
+
+hc:Patient17 a hc:Patient ;
+    hc:first_name "haley perkins" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Arthritis ;
+    hc:registeredAt hc:Hospital17 ;
+    hc:treatedBy hc:Doctor17 ;
+    hc:usesMedication hc:Medication17 .
+
+hc:Patient18 a hc:Patient ;
+    hc:first_name "mRS. jamiE cAMPBELl" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Obesity ;
+    hc:registeredAt hc:Hospital18 ;
+    hc:treatedBy hc:Doctor18 ;
+    hc:usesMedication hc:Medication18 .
+
+hc:Patient19 a hc:Patient ;
+    hc:first_name "LuKE BuRgEss" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital19 ;
+    hc:treatedBy hc:Doctor19 ;
+    hc:usesMedication hc:Medication19 .
+
+hc:Patient2 a hc:Patient ;
+    hc:first_name "LesLie TErRy" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Obesity ;
+    hc:registeredAt hc:Hospital2 ;
+    hc:treatedBy hc:Doctor2 ;
+    hc:usesMedication hc:Medication2 .
+
+hc:Patient20 a hc:Patient ;
+    hc:first_name "dANIEL schmIdt" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital20 ;
+    hc:treatedBy hc:Doctor20 ;
+    hc:usesMedication hc:Medication20 .
+
+hc:Patient21 a hc:Patient ;
+    hc:first_name "tIMOTHY burNs" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital21 ;
+    hc:treatedBy hc:Doctor21 ;
+    hc:usesMedication hc:Medication21 .
+
+hc:Patient22 a hc:Patient ;
+    hc:first_name "ChRISToPHEr BRiGhT" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital22 ;
+    hc:treatedBy hc:Doctor22 ;
+    hc:usesMedication hc:Medication22 .
+
+hc:Patient23 a hc:Patient ;
+    hc:first_name "KatHRYn StewArt" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Arthritis ;
+    hc:registeredAt hc:Hospital23 ;
+    hc:treatedBy hc:Doctor23 ;
+    hc:usesMedication hc:Medication23 .
+
+hc:Patient24 a hc:Patient ;
+    hc:first_name "dR. EilEEn thomPsoN" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital24 ;
+    hc:treatedBy hc:Doctor24 ;
+    hc:usesMedication hc:Medication24 .
+
+hc:Patient25 a hc:Patient ;
+    hc:first_name "PAUl hEndERsOn" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital25 ;
+    hc:treatedBy hc:Doctor25 ;
+    hc:usesMedication hc:Medication25 .
+
+hc:Patient26 a hc:Patient ;
+    hc:first_name "PeTER fiTzgeRaLd" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Obesity ;
+    hc:registeredAt hc:Hospital26 ;
+    hc:treatedBy hc:Doctor26 ;
+    hc:usesMedication hc:Medication26 .
+
+hc:Patient27 a hc:Patient ;
+    hc:first_name "cathy sMaLl" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital27 ;
+    hc:treatedBy hc:Doctor27 ;
+    hc:usesMedication hc:Medication27 .
+
+hc:Patient28 a hc:Patient ;
+    hc:first_name "mr. KenNEth MoORE" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital28 ;
+    hc:treatedBy hc:Doctor28 ;
+    hc:usesMedication hc:Medication28 .
+
+hc:Patient29 a hc:Patient ;
+    hc:first_name "MaRy hUNter" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital29 ;
+    hc:treatedBy hc:Doctor29 ;
+    hc:usesMedication hc:Medication29 .
+
+hc:Patient3 a hc:Patient ;
+    hc:first_name "DaNnY sMitH" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Obesity ;
+    hc:registeredAt hc:Hospital3 ;
+    hc:treatedBy hc:Doctor3 ;
+    hc:usesMedication hc:Medication3 .
+
+hc:Patient30 a hc:Patient ;
+    hc:first_name "jOSHUA OLiVer" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital30 ;
+    hc:treatedBy hc:Doctor30 ;
+    hc:usesMedication hc:Medication30 .
+
+hc:Patient31 a hc:Patient ;
+    hc:first_name "ThOMAS MartInEZ" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital31 ;
+    hc:treatedBy hc:Doctor31 ;
+    hc:usesMedication hc:Medication31 .
+
+hc:Patient32 a hc:Patient ;
+    hc:first_name "JAmES pattERson" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Arthritis ;
+    hc:registeredAt hc:Hospital32 ;
+    hc:treatedBy hc:Doctor32 ;
+    hc:usesMedication hc:Medication32 .
+
+hc:Patient33 a hc:Patient ;
+    hc:first_name "WilLIAM cOOPEr" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Arthritis ;
+    hc:registeredAt hc:Hospital33 ;
+    hc:treatedBy hc:Doctor33 ;
+    hc:usesMedication hc:Medication33 .
+
+hc:Patient34 a hc:Patient ;
+    hc:first_name "Erin oRTEga" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital34 ;
+    hc:treatedBy hc:Doctor34 ;
+    hc:usesMedication hc:Medication34 .
+
+hc:Patient35 a hc:Patient ;
+    hc:first_name "NicOlE RodriGUEz" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital35 ;
+    hc:treatedBy hc:Doctor35 ;
+    hc:usesMedication hc:Medication35 .
+
+hc:Patient36 a hc:Patient ;
+    hc:first_name "DAvID AndErSON" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital36 ;
+    hc:treatedBy hc:Doctor36 ;
+    hc:usesMedication hc:Medication36 .
+
+hc:Patient37 a hc:Patient ;
+    hc:first_name "DEnIse ToRRES" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital37 ;
+    hc:treatedBy hc:Doctor37 ;
+    hc:usesMedication hc:Medication37 .
+
+hc:Patient38 a hc:Patient ;
+    hc:first_name "CasSAndrA Robinson" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital38 ;
+    hc:treatedBy hc:Doctor38 ;
+    hc:usesMedication hc:Medication38 .
+
+hc:Patient39 a hc:Patient ;
+    hc:first_name "NIcOlE LUcErO" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital39 ;
+    hc:treatedBy hc:Doctor39 ;
+    hc:usesMedication hc:Medication39 .
+
+hc:Patient4 a hc:Patient ;
+    hc:first_name "andrEw waTtS" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital4 ;
+    hc:treatedBy hc:Doctor4 ;
+    hc:usesMedication hc:Medication4 .
+
+hc:Patient40 a hc:Patient ;
+    hc:first_name "PAmela fErNanDeZ" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Obesity ;
+    hc:registeredAt hc:Hospital40 ;
+    hc:treatedBy hc:Doctor40 ;
+    hc:usesMedication hc:Medication40 .
+
+hc:Patient41 a hc:Patient ;
+    hc:first_name "chRiSTOPHer LEe" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital41 ;
+    hc:treatedBy hc:Doctor41 ;
+    hc:usesMedication hc:Medication41 .
+
+hc:Patient42 a hc:Patient ;
+    hc:first_name "ThomAS morsE" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital42 ;
+    hc:treatedBy hc:Doctor42 ;
+    hc:usesMedication hc:Medication42 .
+
+hc:Patient43 a hc:Patient ;
+    hc:first_name "Mr. eRiC Lane" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital43 ;
+    hc:treatedBy hc:Doctor43 ;
+    hc:usesMedication hc:Medication43 .
+
+hc:Patient44 a hc:Patient ;
+    hc:first_name "KAThEriNE SmiTH" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Obesity ;
+    hc:registeredAt hc:Hospital44 ;
+    hc:treatedBy hc:Doctor44 ;
+    hc:usesMedication hc:Medication44 .
+
+hc:Patient45 a hc:Patient ;
+    hc:first_name "pAUL wILLiAmS" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital45 ;
+    hc:treatedBy hc:Doctor45 ;
+    hc:usesMedication hc:Medication45 .
+
+hc:Patient46 a hc:Patient ;
+    hc:first_name "lYNn MaRtinez" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital46 ;
+    hc:treatedBy hc:Doctor46 ;
+    hc:usesMedication hc:Medication46 .
+
+hc:Patient47 a hc:Patient ;
+    hc:first_name "chRIsTOpHEr CHaPmAN" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital47 ;
+    hc:treatedBy hc:Doctor47 ;
+    hc:usesMedication hc:Medication47 .
+
+hc:Patient48 a hc:Patient ;
+    hc:first_name "CHRis fRYe" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital48 ;
+    hc:treatedBy hc:Doctor48 ;
+    hc:usesMedication hc:Medication48 .
+
+hc:Patient49 a hc:Patient ;
+    hc:first_name "kyLE bEnneTT" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital49 ;
+    hc:treatedBy hc:Doctor49 ;
+    hc:usesMedication hc:Medication49 .
+
+hc:Patient5 a hc:Patient ;
+    hc:first_name "adrIENNE bEll" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital5 ;
+    hc:treatedBy hc:Doctor5 ;
+    hc:usesMedication hc:Medication5 .
+
+hc:Patient50 a hc:Patient ;
+    hc:first_name "BRandOn coLLINS" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital50 ;
+    hc:treatedBy hc:Doctor50 ;
+    hc:usesMedication hc:Medication50 .
+
+hc:Patient51 a hc:Patient ;
+    hc:first_name "mIchael LiU" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital51 ;
+    hc:treatedBy hc:Doctor51 ;
+    hc:usesMedication hc:Medication51 .
+
+hc:Patient52 a hc:Patient ;
+    hc:first_name "STepHaNie kEnt" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital52 ;
+    hc:treatedBy hc:Doctor52 ;
+    hc:usesMedication hc:Medication52 .
+
+hc:Patient53 a hc:Patient ;
+    hc:first_name "JessE BaNks" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital53 ;
+    hc:treatedBy hc:Doctor53 ;
+    hc:usesMedication hc:Medication53 .
+
+hc:Patient54 a hc:Patient ;
+    hc:first_name "PeGGY LEe" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Obesity ;
+    hc:registeredAt hc:Hospital54 ;
+    hc:treatedBy hc:Doctor54 ;
+    hc:usesMedication hc:Medication54 .
+
+hc:Patient55 a hc:Patient ;
+    hc:first_name "TAmARa hErNAndez" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital55 ;
+    hc:treatedBy hc:Doctor55 ;
+    hc:usesMedication hc:Medication55 .
+
+hc:Patient56 a hc:Patient ;
+    hc:first_name "mR. DAVID pIERce Md" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital56 ;
+    hc:treatedBy hc:Doctor56 ;
+    hc:usesMedication hc:Medication56 .
+
+hc:Patient57 a hc:Patient ;
+    hc:first_name "beThaNY MoOrE" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital57 ;
+    hc:treatedBy hc:Doctor57 ;
+    hc:usesMedication hc:Medication57 .
+
+hc:Patient58 a hc:Patient ;
+    hc:first_name "MIChael MIllS" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital58 ;
+    hc:treatedBy hc:Doctor58 ;
+    hc:usesMedication hc:Medication58 .
+
+hc:Patient59 a hc:Patient ;
+    hc:first_name "kyle Wiley" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital59 ;
+    hc:treatedBy hc:Doctor59 ;
+    hc:usesMedication hc:Medication59 .
+
+hc:Patient6 a hc:Patient ;
+    hc:first_name "EMILY JOHNSOn" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital6 ;
+    hc:treatedBy hc:Doctor6 ;
+    hc:usesMedication hc:Medication6 .
+
+hc:Patient60 a hc:Patient ;
+    hc:first_name "jACqUeLINE jORdaN" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital60 ;
+    hc:treatedBy hc:Doctor60 ;
+    hc:usesMedication hc:Medication60 .
+
+hc:Patient61 a hc:Patient ;
+    hc:first_name "ASHleY guTIERreZ" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Obesity ;
+    hc:registeredAt hc:Hospital61 ;
+    hc:treatedBy hc:Doctor61 ;
+    hc:usesMedication hc:Medication61 .
+
+hc:Patient62 a hc:Patient ;
+    hc:first_name "Kim ScOtt" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital62 ;
+    hc:treatedBy hc:Doctor62 ;
+    hc:usesMedication hc:Medication62 .
+
+hc:Patient63 a hc:Patient ;
+    hc:first_name "tRAvIs carTeR" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital63 ;
+    hc:treatedBy hc:Doctor63 ;
+    hc:usesMedication hc:Medication63 .
+
+hc:Patient64 a hc:Patient ;
+    hc:first_name "LArry rodgeRs" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital64 ;
+    hc:treatedBy hc:Doctor64 ;
+    hc:usesMedication hc:Medication64 .
+
+hc:Patient65 a hc:Patient ;
+    hc:first_name "Nancy glOVeR" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital65 ;
+    hc:treatedBy hc:Doctor65 ;
+    hc:usesMedication hc:Medication65 .
+
+hc:Patient66 a hc:Patient ;
+    hc:first_name "JessIca king" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital66 ;
+    hc:treatedBy hc:Doctor66 ;
+    hc:usesMedication hc:Medication66 .
+
+hc:Patient67 a hc:Patient ;
+    hc:first_name "ChRiStOPhER gOnzAlez" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital67 ;
+    hc:treatedBy hc:Doctor67 ;
+    hc:usesMedication hc:Medication67 .
+
+hc:Patient68 a hc:Patient ;
+    hc:first_name "jOhN hARTmAN" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital68 ;
+    hc:treatedBy hc:Doctor68 ;
+    hc:usesMedication hc:Medication68 .
+
+hc:Patient69 a hc:Patient ;
+    hc:first_name "MicHAEl MillEr" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital69 ;
+    hc:treatedBy hc:Doctor69 ;
+    hc:usesMedication hc:Medication69 .
+
+hc:Patient7 a hc:Patient ;
+    hc:first_name "edwArD EDWaRDs" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital7 ;
+    hc:treatedBy hc:Doctor7 ;
+    hc:usesMedication hc:Medication7 .
+
+hc:Patient70 a hc:Patient ;
+    hc:first_name "Erica myERS" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Arthritis ;
+    hc:registeredAt hc:Hospital70 ;
+    hc:treatedBy hc:Doctor70 ;
+    hc:usesMedication hc:Medication70 .
+
+hc:Patient71 a hc:Patient ;
+    hc:first_name "cAROl PaTtERSoN" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital71 ;
+    hc:treatedBy hc:Doctor71 ;
+    hc:usesMedication hc:Medication71 .
+
+hc:Patient72 a hc:Patient ;
+    hc:first_name "JOSe LopEz" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Obesity ;
+    hc:registeredAt hc:Hospital72 ;
+    hc:treatedBy hc:Doctor72 ;
+    hc:usesMedication hc:Medication72 .
+
+hc:Patient73 a hc:Patient ;
+    hc:first_name "kEVIn SiMmoNs Jr." ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital73 ;
+    hc:treatedBy hc:Doctor73 ;
+    hc:usesMedication hc:Medication73 .
+
+hc:Patient74 a hc:Patient ;
+    hc:first_name "DuANe HaneY" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital74 ;
+    hc:treatedBy hc:Doctor74 ;
+    hc:usesMedication hc:Medication74 .
+
+hc:Patient75 a hc:Patient ;
+    hc:first_name "JONathAn yaTeS" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Arthritis ;
+    hc:registeredAt hc:Hospital75 ;
+    hc:treatedBy hc:Doctor75 ;
+    hc:usesMedication hc:Medication75 .
+
+hc:Patient76 a hc:Patient ;
+    hc:first_name "johN THoMaS" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Arthritis ;
+    hc:registeredAt hc:Hospital76 ;
+    hc:treatedBy hc:Doctor76 ;
+    hc:usesMedication hc:Medication76 .
+
+hc:Patient77 a hc:Patient ;
+    hc:first_name "AdriaN BuckLEY" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Arthritis ;
+    hc:registeredAt hc:Hospital77 ;
+    hc:treatedBy hc:Doctor77 ;
+    hc:usesMedication hc:Medication77 .
+
+hc:Patient78 a hc:Patient ;
+    hc:first_name "apRil SANTIAgO" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital78 ;
+    hc:treatedBy hc:Doctor78 ;
+    hc:usesMedication hc:Medication78 .
+
+hc:Patient79 a hc:Patient ;
+    hc:first_name "DIane scHultz" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Arthritis ;
+    hc:registeredAt hc:Hospital79 ;
+    hc:treatedBy hc:Doctor79 ;
+    hc:usesMedication hc:Medication79 .
+
+hc:Patient8 a hc:Patient ;
+    hc:first_name "CHrisTInA MARtinez" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital8 ;
+    hc:treatedBy hc:Doctor8 ;
+    hc:usesMedication hc:Medication8 .
+
+hc:Patient80 a hc:Patient ;
+    hc:first_name "tiMOThY myers" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital80 ;
+    hc:treatedBy hc:Doctor80 ;
+    hc:usesMedication hc:Medication80 .
+
+hc:Patient81 a hc:Patient ;
+    hc:first_name "NICOLE HUGhes" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Arthritis ;
+    hc:registeredAt hc:Hospital81 ;
+    hc:treatedBy hc:Doctor81 ;
+    hc:usesMedication hc:Medication81 .
+
+hc:Patient82 a hc:Patient ;
+    hc:first_name "ChAd MorEnO" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital82 ;
+    hc:treatedBy hc:Doctor82 ;
+    hc:usesMedication hc:Medication82 .
+
+hc:Patient83 a hc:Patient ;
+    hc:first_name "SeaN jenniNGs" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital83 ;
+    hc:treatedBy hc:Doctor83 ;
+    hc:usesMedication hc:Medication83 .
+
+hc:Patient84 a hc:Patient ;
+    hc:first_name "DIAnE brAnch" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Obesity ;
+    hc:registeredAt hc:Hospital84 ;
+    hc:treatedBy hc:Doctor84 ;
+    hc:usesMedication hc:Medication84 .
+
+hc:Patient85 a hc:Patient ;
+    hc:first_name "cindY OROzco" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital85 ;
+    hc:treatedBy hc:Doctor85 ;
+    hc:usesMedication hc:Medication85 .
+
+hc:Patient86 a hc:Patient ;
+    hc:first_name "pAtriCIa MEdinA" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital86 ;
+    hc:treatedBy hc:Doctor86 ;
+    hc:usesMedication hc:Medication86 .
+
+hc:Patient87 a hc:Patient ;
+    hc:first_name "kayLa padillA" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital87 ;
+    hc:treatedBy hc:Doctor87 ;
+    hc:usesMedication hc:Medication87 .
+
+hc:Patient88 a hc:Patient ;
+    hc:first_name "JUan klEiN" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Arthritis ;
+    hc:registeredAt hc:Hospital88 ;
+    hc:treatedBy hc:Doctor88 ;
+    hc:usesMedication hc:Medication88 .
+
+hc:Patient89 a hc:Patient ;
+    hc:first_name "wILLIAM hIlL" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital89 ;
+    hc:treatedBy hc:Doctor89 ;
+    hc:usesMedication hc:Medication89 .
+
+hc:Patient9 a hc:Patient ;
+    hc:first_name "JASmINe aGuIlaR" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital9 ;
+    hc:treatedBy hc:Doctor9 ;
+    hc:usesMedication hc:Medication9 .
+
+hc:Patient90 a hc:Patient ;
+    hc:first_name "CARL BEst" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital90 ;
+    hc:treatedBy hc:Doctor90 ;
+    hc:usesMedication hc:Medication90 .
+
+hc:Patient91 a hc:Patient ;
+    hc:first_name "TInA GriFfin" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital91 ;
+    hc:treatedBy hc:Doctor91 ;
+    hc:usesMedication hc:Medication91 .
+
+hc:Patient92 a hc:Patient ;
+    hc:first_name "MR. TYler TAYLOR Phd" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital92 ;
+    hc:treatedBy hc:Doctor92 ;
+    hc:usesMedication hc:Medication92 .
+
+hc:Patient93 a hc:Patient ;
+    hc:first_name "TAyLoR howeLl Dds" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital93 ;
+    hc:treatedBy hc:Doctor93 ;
+    hc:usesMedication hc:Medication93 .
+
+hc:Patient94 a hc:Patient ;
+    hc:first_name "mIcHAeL MaRTIn" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Asthma ;
+    hc:registeredAt hc:Hospital94 ;
+    hc:treatedBy hc:Doctor94 ;
+    hc:usesMedication hc:Medication94 .
+
+hc:Patient95 a hc:Patient ;
+    hc:first_name "heatHER mIller" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital95 ;
+    hc:treatedBy hc:Doctor95 ;
+    hc:usesMedication hc:Medication95 .
+
+hc:Patient96 a hc:Patient ;
+    hc:first_name "cathERinE gArDnEr" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Hypertension ;
+    hc:registeredAt hc:Hospital96 ;
+    hc:treatedBy hc:Doctor96 ;
+    hc:usesMedication hc:Medication96 .
+
+hc:Patient97 a hc:Patient ;
+    hc:first_name "ANNE THOMPSoN" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital97 ;
+    hc:treatedBy hc:Doctor97 ;
+    hc:usesMedication hc:Medication97 .
+
+hc:Patient98 a hc:Patient ;
+    hc:first_name "TOdd coopeR" ;
+    hc:gender "Female" ;
+    hc:hasDisease hc:Diabetes ;
+    hc:registeredAt hc:Hospital98 ;
+    hc:treatedBy hc:Doctor98 ;
+    hc:usesMedication hc:Medication98 .
+
+hc:Patient99 a hc:Patient ;
+    hc:first_name "PhILLIP lyOnS" ;
+    hc:gender "Male" ;
+    hc:hasDisease hc:Cancer ;
+    hc:registeredAt hc:Hospital99 ;
+    hc:treatedBy hc:Doctor99 ;
+    hc:usesMedication hc:Medication99 .
+
+hc:age a owl:DatatypeProperty .
+
+hc:blood_type a owl:DatatypeProperty .
+
+hc:description a owl:DatatypeProperty .
+
+hc:disease_name a owl:DatatypeProperty .
+
+hc:first_name a owl:DatatypeProperty .
+
+hc:gender a owl:DatatypeProperty .
+
+hc:hasDisease a owl:ObjectProperty ;
+    rdfs:label "has disease" .
+
+hc:registeredAt a owl:ObjectProperty ;
+    rdfs:label "registered at" .
+
+hc:treatedBy a owl:ObjectProperty ;
+    rdfs:label "treated by" .
+
+hc:usesMedication a owl:ObjectProperty ;
+    rdfs:label "uses medication" .
+
+hc:wikiUrl a owl:DatatypeProperty .
+
+hc:Doctor1 a hc:Doctor ;
+    hc:first_name "Matthew Smith" .
+
+hc:Doctor10 a hc:Doctor ;
+    hc:first_name "Heather Day" .
+
+hc:Doctor100 a hc:Doctor ;
+    hc:first_name "Steven James" .
+
+hc:Doctor11 a hc:Doctor ;
+    hc:first_name "John Duncan" .
+
+hc:Doctor12 a hc:Doctor ;
+    hc:first_name "Douglas Mayo" .
+
+hc:Doctor13 a hc:Doctor ;
+    hc:first_name "Kenneth Fletcher" .
+
+hc:Doctor14 a hc:Doctor ;
+    hc:first_name "Theresa Freeman" .
+
+hc:Doctor15 a hc:Doctor ;
+    hc:first_name "Roberta Stewart" .
+
+hc:Doctor16 a hc:Doctor ;
+    hc:first_name "Maria Dougherty" .
+
+hc:Doctor17 a hc:Doctor ;
+    hc:first_name "Erica Spencer" .
+
+hc:Doctor18 a hc:Doctor ;
+    hc:first_name "Justin Kim" .
+
+hc:Doctor19 a hc:Doctor ;
+    hc:first_name "Justin Moore Jr." .
+
+hc:Doctor2 a hc:Doctor ;
+    hc:first_name "Samantha Davies" .
+
+hc:Doctor20 a hc:Doctor ;
+    hc:first_name "Denise Galloway" .
+
+hc:Doctor21 a hc:Doctor ;
+    hc:first_name "Krista Smith" .
+
+hc:Doctor22 a hc:Doctor ;
+    hc:first_name "Gregory Smith" .
+
+hc:Doctor23 a hc:Doctor ;
+    hc:first_name "Vanessa Newton" .
+
+hc:Doctor24 a hc:Doctor ;
+    hc:first_name "Donna Martinez MD" .
+
+hc:Doctor25 a hc:Doctor ;
+    hc:first_name "Stephanie Kramer" .
+
+hc:Doctor26 a hc:Doctor ;
+    hc:first_name "Angela Contreras" .
+
+hc:Doctor27 a hc:Doctor ;
+    hc:first_name "Wendy Glenn" .
+
+hc:Doctor28 a hc:Doctor ;
+    hc:first_name "James Ellis" .
+
+hc:Doctor29 a hc:Doctor ;
+    hc:first_name "Jared Bruce Jr." .
+
+hc:Doctor3 a hc:Doctor ;
+    hc:first_name "Tiffany Mitchell" .
+
+hc:Doctor30 a hc:Doctor ;
+    hc:first_name "Brandy Mitchell" .
+
+hc:Doctor31 a hc:Doctor ;
+    hc:first_name "Jacob Huynh" .
+
+hc:Doctor32 a hc:Doctor ;
+    hc:first_name "Kristina Frazier" .
+
+hc:Doctor33 a hc:Doctor ;
+    hc:first_name "John Hartman" .
+
+hc:Doctor34 a hc:Doctor ;
+    hc:first_name "Heather Garcia" .
+
+hc:Doctor35 a hc:Doctor ;
+    hc:first_name "Lynn Young" .
+
+hc:Doctor36 a hc:Doctor ;
+    hc:first_name "Emma Allison" .
+
+hc:Doctor37 a hc:Doctor ;
+    hc:first_name "Laura Myers" .
+
+hc:Doctor38 a hc:Doctor ;
+    hc:first_name "Travis Parsons" .
+
+hc:Doctor39 a hc:Doctor ;
+    hc:first_name "Christine Johnson" .
+
+hc:Doctor4 a hc:Doctor ;
+    hc:first_name "Kevin Wells" .
+
+hc:Doctor40 a hc:Doctor ;
+    hc:first_name "Emily Taylor" .
+
+hc:Doctor41 a hc:Doctor ;
+    hc:first_name "William Reynolds" .
+
+hc:Doctor42 a hc:Doctor ;
+    hc:first_name "Jennifer Carter" .
+
+hc:Doctor43 a hc:Doctor ;
+    hc:first_name "Matthew Thomas" .
+
+hc:Doctor44 a hc:Doctor ;
+    hc:first_name "Mary Logan" .
+
+hc:Doctor45 a hc:Doctor ;
+    hc:first_name "Kristin Martinez" .
+
+hc:Doctor46 a hc:Doctor ;
+    hc:first_name "Daniel Murphy" .
+
+hc:Doctor47 a hc:Doctor ;
+    hc:first_name "Emily Patterson" .
+
+hc:Doctor48 a hc:Doctor ;
+    hc:first_name "Heather Smith" .
+
+hc:Doctor49 a hc:Doctor ;
+    hc:first_name "John Smith" .
+
+hc:Doctor5 a hc:Doctor ;
+    hc:first_name "Kathleen Hanna" .
+
+hc:Doctor50 a hc:Doctor ;
+    hc:first_name "Cameron Young" .
+
+hc:Doctor51 a hc:Doctor ;
+    hc:first_name "Vicki Nguyen" .
+
+hc:Doctor52 a hc:Doctor ;
+    hc:first_name "Mary Moss" .
+
+hc:Doctor53 a hc:Doctor ;
+    hc:first_name "Alexander Garcia" .
+
+hc:Doctor54 a hc:Doctor ;
+    hc:first_name "Patrick Burns" .
+
+hc:Doctor55 a hc:Doctor ;
+    hc:first_name "Kayla Powers" .
+
+hc:Doctor56 a hc:Doctor ;
+    hc:first_name "Julia Cox" .
+
+hc:Doctor57 a hc:Doctor ;
+    hc:first_name "Penny Pruitt" .
+
+hc:Doctor58 a hc:Doctor ;
+    hc:first_name "Mrs. Lori Hurst PhD" .
+
+hc:Doctor59 a hc:Doctor ;
+    hc:first_name "Stephen Carr" .
+
+hc:Doctor6 a hc:Doctor ;
+    hc:first_name "Taylor Newton" .
+
+hc:Doctor60 a hc:Doctor ;
+    hc:first_name "Jacob Daniel" .
+
+hc:Doctor61 a hc:Doctor ;
+    hc:first_name "Tyler Braun" .
+
+hc:Doctor62 a hc:Doctor ;
+    hc:first_name "Cindy Ellis" .
+
+hc:Doctor63 a hc:Doctor ;
+    hc:first_name "Megan Hahn" .
+
+hc:Doctor64 a hc:Doctor ;
+    hc:first_name "Eric Kelly" .
+
+hc:Doctor65 a hc:Doctor ;
+    hc:first_name "Jennifer Larson" .
+
+hc:Doctor66 a hc:Doctor ;
+    hc:first_name "William Hess" .
+
+hc:Doctor67 a hc:Doctor ;
+    hc:first_name "Patricia Dunn" .
+
+hc:Doctor68 a hc:Doctor ;
+    hc:first_name "Jack Jackson" .
+
+hc:Doctor69 a hc:Doctor ;
+    hc:first_name "Jonathan Drake" .
+
+hc:Doctor7 a hc:Doctor ;
+    hc:first_name "Kelly Olson" .
+
+hc:Doctor70 a hc:Doctor ;
+    hc:first_name "Ian Benitez" .
+
+hc:Doctor71 a hc:Doctor ;
+    hc:first_name "Jamie Baker" .
+
+hc:Doctor72 a hc:Doctor ;
+    hc:first_name "Erika Jackson" .
+
+hc:Doctor73 a hc:Doctor ;
+    hc:first_name "Amanda Garcia" .
+
+hc:Doctor74 a hc:Doctor ;
+    hc:first_name "Raven Wong" .
+
+hc:Doctor75 a hc:Doctor ;
+    hc:first_name "Cynthia Scott" .
+
+hc:Doctor76 a hc:Doctor ;
+    hc:first_name "Mark Padilla" .
+
+hc:Doctor77 a hc:Doctor ;
+    hc:first_name "Julie Ramirez" .
+
+hc:Doctor78 a hc:Doctor ;
+    hc:first_name "Jacob Rich" .
+
+hc:Doctor79 a hc:Doctor ;
+    hc:first_name "Mark Hartman Jr." .
+
+hc:Doctor8 a hc:Doctor ;
+    hc:first_name "Suzanne Thomas" .
+
+hc:Doctor80 a hc:Doctor ;
+    hc:first_name "Timothy Baker" .
+
+hc:Doctor81 a hc:Doctor ;
+    hc:first_name "Lori Sanchez" .
+
+hc:Doctor82 a hc:Doctor ;
+    hc:first_name "Connie Boyd" .
+
+hc:Doctor83 a hc:Doctor ;
+    hc:first_name "James Tucker" .
+
+hc:Doctor84 a hc:Doctor ;
+    hc:first_name "Juan Acevedo" .
+
+hc:Doctor85 a hc:Doctor ;
+    hc:first_name "Julie Finley" .
+
+hc:Doctor86 a hc:Doctor ;
+    hc:first_name "Miguel Parker" .
+
+hc:Doctor87 a hc:Doctor ;
+    hc:first_name "Jermaine Peters" .
+
+hc:Doctor88 a hc:Doctor ;
+    hc:first_name "Lisa Edwards" .
+
+hc:Doctor89 a hc:Doctor ;
+    hc:first_name "Matthew Walker" .
+
+hc:Doctor9 a hc:Doctor ;
+    hc:first_name "Daniel Ferguson" .
+
+hc:Doctor90 a hc:Doctor ;
+    hc:first_name "Gregory Hansen" .
+
+hc:Doctor91 a hc:Doctor ;
+    hc:first_name "Jessica Cruz" .
+
+hc:Doctor92 a hc:Doctor ;
+    hc:first_name "Robert Salazar" .
+
+hc:Doctor93 a hc:Doctor ;
+    hc:first_name "Kyle Patterson" .
+
+hc:Doctor94 a hc:Doctor ;
+    hc:first_name "John Summers" .
+
+hc:Doctor95 a hc:Doctor ;
+    hc:first_name "Scott Grant" .
+
+hc:Doctor96 a hc:Doctor ;
+    hc:first_name "David Ruiz" .
+
+hc:Doctor97 a hc:Doctor ;
+    hc:first_name "Kyle Smith" .
+
+hc:Doctor98 a hc:Doctor ;
+    hc:first_name "Jason Price" .
+
+hc:Doctor99 a hc:Doctor ;
+    hc:first_name "Stephanie Clements" .
+
+hc:Hospital1 a hc:Hospital ;
+    hc:first_name "Sons and Miller" ;
+    geo:asWKT "POINT(115.211 -8.649000000000001)"^^geo:wktLiteral .
+
+hc:Hospital10 a hc:Hospital ;
+    hc:first_name "Padilla-Walker" ;
+    geo:asWKT "POINT(115.22 -8.64)"^^geo:wktLiteral .
+
+hc:Hospital100 a hc:Hospital ;
+    hc:first_name "Luna Inc" ;
+    geo:asWKT "POINT(115.30999999999999 -8.55)"^^geo:wktLiteral .
+
+hc:Hospital11 a hc:Hospital ;
+    hc:first_name "Schaefer-Porter" ;
+    geo:asWKT "POINT(115.22099999999999 -8.639000000000001)"^^geo:wktLiteral .
+
+hc:Hospital12 a hc:Hospital ;
+    hc:first_name "Lyons-Blair" ;
+    geo:asWKT "POINT(115.222 -8.638)"^^geo:wktLiteral .
+
+hc:Hospital13 a hc:Hospital ;
+    hc:first_name "Powers Miller, and Flores" ;
+    geo:asWKT "POINT(115.223 -8.637)"^^geo:wktLiteral .
+
+hc:Hospital14 a hc:Hospital ;
+    hc:first_name "Rivera-Gutierrez" ;
+    geo:asWKT "POINT(115.22399999999999 -8.636000000000001)"^^geo:wktLiteral .
+
+hc:Hospital15 a hc:Hospital ;
+    hc:first_name "Morris-Arellano" ;
+    geo:asWKT "POINT(115.225 -8.635)"^^geo:wktLiteral .
+
+hc:Hospital16 a hc:Hospital ;
+    hc:first_name "Cline-Williams" ;
+    geo:asWKT "POINT(115.226 -8.634)"^^geo:wktLiteral .
+
+hc:Hospital17 a hc:Hospital ;
+    hc:first_name "Cervantes-Wells" ;
+    geo:asWKT "POINT(115.22699999999999 -8.633000000000001)"^^geo:wktLiteral .
+
+hc:Hospital18 a hc:Hospital ;
+    hc:first_name "Torres, and Harrison Jones" ;
+    geo:asWKT "POINT(115.228 -8.632)"^^geo:wktLiteral .
+
+hc:Hospital19 a hc:Hospital ;
+    hc:first_name "Houston PLC" ;
+    geo:asWKT "POINT(115.229 -8.631)"^^geo:wktLiteral .
+
+hc:Hospital2 a hc:Hospital ;
+    hc:first_name "Kim Inc" ;
+    geo:asWKT "POINT(115.21199999999999 -8.648)"^^geo:wktLiteral .
+
+hc:Hospital20 a hc:Hospital ;
+    hc:first_name "Hammond Ltd" ;
+    geo:asWKT "POINT(115.22999999999999 -8.63)"^^geo:wktLiteral .
+
+hc:Hospital21 a hc:Hospital ;
+    hc:first_name "Jones LLC" ;
+    geo:asWKT "POINT(115.231 -8.629)"^^geo:wktLiteral .
+
+hc:Hospital22 a hc:Hospital ;
+    hc:first_name "Williams-Davis" ;
+    geo:asWKT "POINT(115.232 -8.628)"^^geo:wktLiteral .
+
+hc:Hospital23 a hc:Hospital ;
+    hc:first_name "Clark-Mayo" ;
+    geo:asWKT "POINT(115.23299999999999 -8.627)"^^geo:wktLiteral .
+
+hc:Hospital24 a hc:Hospital ;
+    hc:first_name "and Sons Smith" ;
+    geo:asWKT "POINT(115.234 -8.626000000000001)"^^geo:wktLiteral .
+
+hc:Hospital25 a hc:Hospital ;
+    hc:first_name "Wilson Group" ;
+    geo:asWKT "POINT(115.235 -8.625)"^^geo:wktLiteral .
+
+hc:Hospital26 a hc:Hospital ;
+    hc:first_name "Garner-Bowman" ;
+    geo:asWKT "POINT(115.23599999999999 -8.624)"^^geo:wktLiteral .
+
+hc:Hospital27 a hc:Hospital ;
+    hc:first_name "Brown, and Jones Weaver" ;
+    geo:asWKT "POINT(115.237 -8.623000000000001)"^^geo:wktLiteral .
+
+hc:Hospital28 a hc:Hospital ;
+    hc:first_name "Serrano-Dixon" ;
+    geo:asWKT "POINT(115.238 -8.622)"^^geo:wktLiteral .
+
+hc:Hospital29 a hc:Hospital ;
+    hc:first_name "Gardner-Miller" ;
+    geo:asWKT "POINT(115.23899999999999 -8.621)"^^geo:wktLiteral .
+
+hc:Hospital3 a hc:Hospital ;
+    hc:first_name "Cook PLC" ;
+    geo:asWKT "POINT(115.213 -8.647)"^^geo:wktLiteral .
+
+hc:Hospital30 a hc:Hospital ;
+    hc:first_name "Guerrero-Boone" ;
+    geo:asWKT "POINT(115.24 -8.620000000000001)"^^geo:wktLiteral .
+
+hc:Hospital31 a hc:Hospital ;
+    hc:first_name "Hart Ltd" ;
+    geo:asWKT "POINT(115.241 -8.619)"^^geo:wktLiteral .
+
+hc:Hospital32 a hc:Hospital ;
+    hc:first_name "Cruz-Santiago" ;
+    geo:asWKT "POINT(115.24199999999999 -8.618)"^^geo:wktLiteral .
+
+hc:Hospital33 a hc:Hospital ;
+    hc:first_name "Group Duncan" ;
+    geo:asWKT "POINT(115.243 -8.617)"^^geo:wktLiteral .
+
+hc:Hospital34 a hc:Hospital ;
+    hc:first_name "Lopez-Phillips" ;
+    geo:asWKT "POINT(115.244 -8.616)"^^geo:wktLiteral .
+
+hc:Hospital35 a hc:Hospital ;
+    hc:first_name "Poole Inc" ;
+    geo:asWKT "POINT(115.24499999999999 -8.615)"^^geo:wktLiteral .
+
+hc:Hospital36 a hc:Hospital ;
+    hc:first_name "Sons and Cox" ;
+    geo:asWKT "POINT(115.246 -8.614)"^^geo:wktLiteral .
+
+hc:Hospital37 a hc:Hospital ;
+    hc:first_name "LLC Martin" ;
+    geo:asWKT "POINT(115.247 -8.613)"^^geo:wktLiteral .
+
+hc:Hospital38 a hc:Hospital ;
+    hc:first_name "Espinoza-Stone" ;
+    geo:asWKT "POINT(115.24799999999999 -8.612)"^^geo:wktLiteral .
+
+hc:Hospital39 a hc:Hospital ;
+    hc:first_name "and Garcia Morris Cunningham," ;
+    geo:asWKT "POINT(115.249 -8.611)"^^geo:wktLiteral .
+
+hc:Hospital4 a hc:Hospital ;
+    hc:first_name "Hernandez Rogers and Vang," ;
+    geo:asWKT "POINT(115.214 -8.646)"^^geo:wktLiteral .
+
+hc:Hospital40 a hc:Hospital ;
+    hc:first_name "Walton-Meyer" ;
+    geo:asWKT "POINT(115.25 -8.610000000000001)"^^geo:wktLiteral .
+
+hc:Hospital41 a hc:Hospital ;
+    hc:first_name "PLC Young" ;
+    geo:asWKT "POINT(115.25099999999999 -8.609)"^^geo:wktLiteral .
+
+hc:Hospital42 a hc:Hospital ;
+    hc:first_name "Meadows Group" ;
+    geo:asWKT "POINT(115.252 -8.608)"^^geo:wktLiteral .
+
+hc:Hospital43 a hc:Hospital ;
+    hc:first_name "and Howell Brooks, Rogers" ;
+    geo:asWKT "POINT(115.253 -8.607000000000001)"^^geo:wktLiteral .
+
+hc:Hospital44 a hc:Hospital ;
+    hc:first_name "and Mcclure White Boone," ;
+    geo:asWKT "POINT(115.25399999999999 -8.606)"^^geo:wktLiteral .
+
+hc:Hospital45 a hc:Hospital ;
+    hc:first_name "Gates Brown, and Stuart" ;
+    geo:asWKT "POINT(115.255 -8.605)"^^geo:wktLiteral .
+
+hc:Hospital46 a hc:Hospital ;
+    hc:first_name "Group Armstrong" ;
+    geo:asWKT "POINT(115.256 -8.604000000000001)"^^geo:wktLiteral .
+
+hc:Hospital47 a hc:Hospital ;
+    hc:first_name "Ltd Schwartz" ;
+    geo:asWKT "POINT(115.25699999999999 -8.603)"^^geo:wktLiteral .
+
+hc:Hospital48 a hc:Hospital ;
+    hc:first_name "Nelson-Phillips" ;
+    geo:asWKT "POINT(115.258 -8.602)"^^geo:wktLiteral .
+
+hc:Hospital49 a hc:Hospital ;
+    hc:first_name "Knight and Nguyen, Riggs" ;
+    geo:asWKT "POINT(115.259 -8.601)"^^geo:wktLiteral .
+
+hc:Hospital5 a hc:Hospital ;
+    hc:first_name "White-White" ;
+    geo:asWKT "POINT(115.21499999999999 -8.645)"^^geo:wktLiteral .
+
+hc:Hospital50 a hc:Hospital ;
+    hc:first_name "Lopez PLC" ;
+    geo:asWKT "POINT(115.25999999999999 -8.6)"^^geo:wktLiteral .
+
+hc:Hospital51 a hc:Hospital ;
+    hc:first_name "Fernandez and Phillips, Singh" ;
+    geo:asWKT "POINT(115.261 -8.599)"^^geo:wktLiteral .
+
+hc:Hospital52 a hc:Hospital ;
+    hc:first_name "Beck-Galloway" ;
+    geo:asWKT "POINT(115.262 -8.598)"^^geo:wktLiteral .
+
+hc:Hospital53 a hc:Hospital ;
+    hc:first_name "Decker Glover, and Christensen" ;
+    geo:asWKT "POINT(115.26299999999999 -8.597)"^^geo:wktLiteral .
+
+hc:Hospital54 a hc:Hospital ;
+    hc:first_name "Nelson Walker Myers, and" ;
+    geo:asWKT "POINT(115.264 -8.596)"^^geo:wktLiteral .
+
+hc:Hospital55 a hc:Hospital ;
+    hc:first_name "Mitchell-Navarro" ;
+    geo:asWKT "POINT(115.265 -8.595)"^^geo:wktLiteral .
+
+hc:Hospital56 a hc:Hospital ;
+    hc:first_name "Group Delgado" ;
+    geo:asWKT "POINT(115.26599999999999 -8.594000000000001)"^^geo:wktLiteral .
+
+hc:Hospital57 a hc:Hospital ;
+    hc:first_name "and Montes Graves, Thomas" ;
+    geo:asWKT "POINT(115.267 -8.593)"^^geo:wktLiteral .
+
+hc:Hospital58 a hc:Hospital ;
+    hc:first_name "Hall-Bentley" ;
+    geo:asWKT "POINT(115.268 -8.592)"^^geo:wktLiteral .
+
+hc:Hospital59 a hc:Hospital ;
+    hc:first_name "Taylor-Nguyen" ;
+    geo:asWKT "POINT(115.26899999999999 -8.591000000000001)"^^geo:wktLiteral .
+
+hc:Hospital6 a hc:Hospital ;
+    hc:first_name "Nunez-Humphrey" ;
+    geo:asWKT "POINT(115.216 -8.644)"^^geo:wktLiteral .
+
+hc:Hospital60 a hc:Hospital ;
+    hc:first_name "Hunter-Grant" ;
+    geo:asWKT "POINT(115.27 -8.59)"^^geo:wktLiteral .
+
+hc:Hospital61 a hc:Hospital ;
+    hc:first_name "Miller-Lawson" ;
+    geo:asWKT "POINT(115.271 -8.589)"^^geo:wktLiteral .
+
+hc:Hospital62 a hc:Hospital ;
+    hc:first_name "Scott-Kelly" ;
+    geo:asWKT "POINT(115.27199999999999 -8.588000000000001)"^^geo:wktLiteral .
+
+hc:Hospital63 a hc:Hospital ;
+    hc:first_name "Moss and Ferguson, Baker" ;
+    geo:asWKT "POINT(115.273 -8.587)"^^geo:wktLiteral .
+
+hc:Hospital64 a hc:Hospital ;
+    hc:first_name "and Mason Smith Chase," ;
+    geo:asWKT "POINT(115.27399999999999 -8.586)"^^geo:wktLiteral .
+
+hc:Hospital65 a hc:Hospital ;
+    hc:first_name "Khan, and Rodriguez Fischer" ;
+    geo:asWKT "POINT(115.27499999999999 -8.585)"^^geo:wktLiteral .
+
+hc:Hospital66 a hc:Hospital ;
+    hc:first_name "Sons Watson and" ;
+    geo:asWKT "POINT(115.276 -8.584)"^^geo:wktLiteral .
+
+hc:Hospital67 a hc:Hospital ;
+    hc:first_name "Rhodes-Carey" ;
+    geo:asWKT "POINT(115.27699999999999 -8.583)"^^geo:wktLiteral .
+
+hc:Hospital68 a hc:Hospital ;
+    hc:first_name "Bullock-Ramsey" ;
+    geo:asWKT "POINT(115.27799999999999 -8.582)"^^geo:wktLiteral .
+
+hc:Hospital69 a hc:Hospital ;
+    hc:first_name "Clark Brown, and Myers" ;
+    geo:asWKT "POINT(115.279 -8.581)"^^geo:wktLiteral .
+
+hc:Hospital7 a hc:Hospital ;
+    hc:first_name "Group Middleton" ;
+    geo:asWKT "POINT(115.217 -8.643)"^^geo:wktLiteral .
+
+hc:Hospital70 a hc:Hospital ;
+    hc:first_name "Jackson and Lane, Dillon" ;
+    geo:asWKT "POINT(115.27999999999999 -8.58)"^^geo:wktLiteral .
+
+hc:Hospital71 a hc:Hospital ;
+    hc:first_name "Turner Cook, Banks and" ;
+    geo:asWKT "POINT(115.28099999999999 -8.579)"^^geo:wktLiteral .
+
+hc:Hospital72 a hc:Hospital ;
+    hc:first_name "Miles, and Weaver Hudson" ;
+    geo:asWKT "POINT(115.282 -8.578000000000001)"^^geo:wktLiteral .
+
+hc:Hospital73 a hc:Hospital ;
+    hc:first_name "Evans Ltd" ;
+    geo:asWKT "POINT(115.28299999999999 -8.577)"^^geo:wktLiteral .
+
+hc:Hospital74 a hc:Hospital ;
+    hc:first_name "Sons and Schaefer" ;
+    geo:asWKT "POINT(115.28399999999999 -8.576)"^^geo:wktLiteral .
+
+hc:Hospital75 a hc:Hospital ;
+    hc:first_name "Sons Hodges and" ;
+    geo:asWKT "POINT(115.285 -8.575000000000001)"^^geo:wktLiteral .
+
+hc:Hospital76 a hc:Hospital ;
+    hc:first_name "Simpson-Mccall" ;
+    geo:asWKT "POINT(115.28599999999999 -8.574)"^^geo:wktLiteral .
+
+hc:Hospital77 a hc:Hospital ;
+    hc:first_name "Lin Thompson Wells, and" ;
+    geo:asWKT "POINT(115.28699999999999 -8.573)"^^geo:wktLiteral .
+
+hc:Hospital78 a hc:Hospital ;
+    hc:first_name "Jones-Scott" ;
+    geo:asWKT "POINT(115.288 -8.572000000000001)"^^geo:wktLiteral .
+
+hc:Hospital79 a hc:Hospital ;
+    hc:first_name "Howe-Kelly" ;
+    geo:asWKT "POINT(115.28899999999999 -8.571)"^^geo:wktLiteral .
+
+hc:Hospital8 a hc:Hospital ;
+    hc:first_name "Powell Robinson and Valdez," ;
+    geo:asWKT "POINT(115.21799999999999 -8.642000000000001)"^^geo:wktLiteral .
+
+hc:Hospital80 a hc:Hospital ;
+    hc:first_name "and Sons Reyes" ;
+    geo:asWKT "POINT(115.28999999999999 -8.57)"^^geo:wktLiteral .
+
+hc:Hospital81 a hc:Hospital ;
+    hc:first_name "Shaw-Young" ;
+    geo:asWKT "POINT(115.291 -8.569)"^^geo:wktLiteral .
+
+hc:Hospital82 a hc:Hospital ;
+    hc:first_name "Inc Skinner" ;
+    geo:asWKT "POINT(115.29199999999999 -8.568)"^^geo:wktLiteral .
+
+hc:Hospital83 a hc:Hospital ;
+    hc:first_name "Clark-Johnson" ;
+    geo:asWKT "POINT(115.29299999999999 -8.567)"^^geo:wktLiteral .
+
+hc:Hospital84 a hc:Hospital ;
+    hc:first_name "Perez and Sons" ;
+    geo:asWKT "POINT(115.294 -8.566)"^^geo:wktLiteral .
+
+hc:Hospital85 a hc:Hospital ;
+    hc:first_name "Kemp LLC" ;
+    geo:asWKT "POINT(115.29499999999999 -8.565)"^^geo:wktLiteral .
+
+hc:Hospital86 a hc:Hospital ;
+    hc:first_name "LLC Dixon" ;
+    geo:asWKT "POINT(115.29599999999999 -8.564)"^^geo:wktLiteral .
+
+hc:Hospital87 a hc:Hospital ;
+    hc:first_name "and Morales Jennings Cook," ;
+    geo:asWKT "POINT(115.297 -8.563)"^^geo:wktLiteral .
+
+hc:Hospital88 a hc:Hospital ;
+    hc:first_name "Group Hood" ;
+    geo:asWKT "POINT(115.29799999999999 -8.562000000000001)"^^geo:wktLiteral .
+
+hc:Hospital89 a hc:Hospital ;
+    hc:first_name "Lindsey Inc" ;
+    geo:asWKT "POINT(115.29899999999999 -8.561)"^^geo:wktLiteral .
+
+hc:Hospital9 a hc:Hospital ;
+    hc:first_name "Sons Rich and" ;
+    geo:asWKT "POINT(115.219 -8.641)"^^geo:wktLiteral .
+
+hc:Hospital90 a hc:Hospital ;
+    hc:first_name "Ltd Wang" ;
+    geo:asWKT "POINT(115.3 -8.56)"^^geo:wktLiteral .
+
+hc:Hospital91 a hc:Hospital ;
+    hc:first_name "Inc Ford" ;
+    geo:asWKT "POINT(115.30099999999999 -8.559000000000001)"^^geo:wktLiteral .
+
+hc:Hospital92 a hc:Hospital ;
+    hc:first_name "Dean-Hawkins" ;
+    geo:asWKT "POINT(115.30199999999999 -8.558)"^^geo:wktLiteral .
+
+hc:Hospital93 a hc:Hospital ;
+    hc:first_name "Walter PLC" ;
+    geo:asWKT "POINT(115.303 -8.557)"^^geo:wktLiteral .
+
+hc:Hospital94 a hc:Hospital ;
+    hc:first_name "Sons Horn and" ;
+    geo:asWKT "POINT(115.30399999999999 -8.556000000000001)"^^geo:wktLiteral .
+
+hc:Hospital95 a hc:Hospital ;
+    hc:first_name "Powell Ward, and Mercado" ;
+    geo:asWKT "POINT(115.30499999999999 -8.555)"^^geo:wktLiteral .
+
+hc:Hospital96 a hc:Hospital ;
+    hc:first_name "James Ltd" ;
+    geo:asWKT "POINT(115.306 -8.554)"^^geo:wktLiteral .
+
+hc:Hospital97 a hc:Hospital ;
+    hc:first_name "Kemp-Munoz" ;
+    geo:asWKT "POINT(115.30699999999999 -8.553)"^^geo:wktLiteral .
+
+hc:Hospital98 a hc:Hospital ;
+    hc:first_name "Henderson-Taylor" ;
+    geo:asWKT "POINT(115.30799999999999 -8.552)"^^geo:wktLiteral .
+
+hc:Hospital99 a hc:Hospital ;
+    hc:first_name "Parsons, Hartman Martinez and" ;
+    geo:asWKT "POINT(115.309 -8.551)"^^geo:wktLiteral .
+
+hc:Medication1 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication10 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication100 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication11 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication12 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication13 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication14 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication15 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication16 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication17 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication18 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication19 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication2 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication20 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication21 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication22 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication23 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication24 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication25 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication26 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication27 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication28 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication29 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication3 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication30 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication31 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication32 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication33 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication34 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication35 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication36 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication37 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication38 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication39 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication4 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication40 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication41 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication42 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication43 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication44 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication45 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication46 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication47 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication48 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication49 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication5 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication50 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication51 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication52 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication53 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication54 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication55 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication56 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication57 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication58 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication59 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication6 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication60 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication61 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication62 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication63 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication64 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication65 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication66 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication67 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication68 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication69 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication7 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication70 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication71 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication72 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication73 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication74 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication75 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication76 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication77 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication78 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication79 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication8 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication80 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication81 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication82 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication83 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication84 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication85 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication86 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication87 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication88 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication89 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication9 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication90 a hc:Medication ;
+    hc:first_name "Paracetamol" .
+
+hc:Medication91 a hc:Medication ;
+    hc:first_name "Penicillin" .
+
+hc:Medication92 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication93 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication94 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication95 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication96 a hc:Medication ;
+    hc:first_name "Lipitor" .
+
+hc:Medication97 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Medication98 a hc:Medication ;
+    hc:first_name "Ibuprofen" .
+
+hc:Medication99 a hc:Medication ;
+    hc:first_name "Aspirin" .
+
+hc:Person a owl:Class ;
+    rdfs:label "Person" .
+
+hc:Disease a owl:Class ;
+    rdfs:label "Disease" .
+
+hc:Arthritis a hc:Disease ;
+    hc:description "Arthritis is a general medical term used to describe a disorder in which the smooth cartilagenous layer that lines a joint is lost, resulting in bone grinding on bone during joint movement. Symptoms generally include joint pain and stiffness. Other symptoms may include redness, warmth, swelling, and decreased range of motion of the affected joints. In certain types of arthritis, other organs, such as the skin, are also affected. Onset can be gradual or sudden." ;
+    hc:disease_name "Arthritis" ;
+    hc:wikiUrl "https://en.wikipedia.org/wiki/Arthritis" .
+
+hc:Obesity a hc:Disease ;
+    hc:description "Obesity is a medical condition, considered a disease by multiple organizations, in which excess body fat has accumulated to such an extent that it can have negative effects on health. People are classified as obese when their body mass index (BMI)—a person's weight divided by the square of the person's height—is over 30 kg/m2; the range 25–30 kg/m2 is defined as overweight. Some East Asian countries use lower BMI thresholds to define obesity. Obesity is a major cause of disability and is correla" ;
+    hc:disease_name "Obesity" ;
+    hc:wikiUrl "https://en.wikipedia.org/wiki/Obesity" .
+
+hc:Asthma a hc:Disease ;
+    hc:description "Asthma is a common long-term inflammatory disease of the airways. It is characterized by variable and recurring symptoms and reduced lung function. Symptoms include episodes of wheezing, coughing, chest tightness, and shortness of breath. A sudden worsening of asthma symptoms sometimes called an asthma attack or an asthma exacerbation can occur when allergens, pollen, dust, or other particles are inhaled into the lungs, causing the bronchioles to constrict and produce mucus, which then restricts" ;
+    hc:disease_name "Asthma" ;
+    hc:wikiUrl "https://en.wikipedia.org/wiki/Asthma" .
+
+hc:Diabetes a hc:Disease ;
+    hc:description "Diabetes mellitus, commonly known as diabetes, is a group of common endocrine diseases characterized by sustained high blood sugar levels. Diabetes tends to progress in severity, and is due to either a reduced production of the hormone insulin by the pancreas or unresponsiveness of bodily cells to insulin's effects. Classic symptoms include the three Ps: polydipsia, polyuria, and polyphagia, together with weight loss and blurred vision. If left untreated, the disease can lead to many health comp" ;
+    hc:disease_name "Diabetes" ;
+    hc:wikiUrl "https://en.wikipedia.org/wiki/Diabetes" .
+
+hc:Hypertension a hc:Disease ;
+    hc:description "Hypertension, also known as high blood pressure, is a long-term medical condition in which the blood pressure in the arteries is persistently elevated. High blood pressure usually does not cause symptoms itself. It is, however, a major risk factor for stroke, coronary artery disease, heart failure, atrial fibrillation, peripheral arterial disease, vision loss, chronic kidney disease, and dementia. Hypertension is a major cause of premature death worldwide." ;
+    hc:disease_name "Hypertension" ;
+    hc:wikiUrl "https://en.wikipedia.org/wiki/Hypertension" .
+
+hc:Cancer a hc:Disease ;
+    hc:description "Cancer is a group of diseases involving uncontrolled cell growth typically resulting in tumors with the potential to invade or spread to other parts of the body. These malignant tumors contrast with benign tumors, which do not spread. Over 100 types of cancers affect humans." ;
+    hc:disease_name "Cancer" ;
+    hc:wikiUrl "https://en.wikipedia.org/wiki/Cancer" .
+
+hc:Doctor a owl:Class ;
+    rdfs:label "Doctor" ;
+    rdfs:subClassOf hc:Person .
+
+hc:Hospital a owl:Class ;
+    rdfs:label "Hospital" .
+
+hc:Medication a owl:Class ;
+    rdfs:label "Medication" .
+
+hc:Patient a owl:Class ;
+    rdfs:label "Patient" ;
+    rdfs:subClassOf hc:Person .
+

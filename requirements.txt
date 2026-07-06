@@ -1,0 +1,7 @@
+flask
+pandas
+rdflib
+py2neo
+neo4j
+requests
+beautifulsoup4
